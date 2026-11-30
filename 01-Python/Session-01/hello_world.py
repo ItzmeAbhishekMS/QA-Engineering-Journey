@@ -1,0 +1,5 @@
+print ("Hello World !")
+print("Welcome to my Software Quality Engineering Journey")
+print ("I am learning Python from scratch")
+print("My goal is to become a Hybrid Software Quality Engineer")
+print("I'm learning Python because it is a high-level programming language and it is widely used in the field of Software Quality Engineering")
