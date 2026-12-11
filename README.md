@@ -85,6 +85,13 @@ This repository is organised into the following learning areas:
 QA-Engineering-Journey/
 │
 ├── 01-Python/
+│   ├── Session-01-Python-Introduction/
+│   ├── Session-02-Variables-and-Data-Types/
+│   ├── Session-03-Strings-and-User-Input/
+│   ├── Session-04-Conditional-Statements/
+│   ├── Session-05-Loops-and-Iteration/
+│   └── Session-06-Data-Structures/
+│
 ├── 02-Automation/
 ├── 03-Performance/
 ├── 04-API-Testing/
@@ -131,9 +138,22 @@ Rather than focusing only on theoretical concepts, I aim to:
 
 ## Current Progress
 
-- [x] Python Sessions 01–05 completed.
-- [ ] Python Data Structures and Advanced Concepts.
-- [ ] Python-based Automation.
+### Python Programming
+
+- [x] Session 01 – Python Introduction and Development Environment.
+- [x] Session 02 – Variables, Data Types and Operators.
+- [x] Session 03 – Strings, String Operations and User Input.
+- [x] Session 04 – Conditional Statements and Decision Making.
+- [x] Session 05 – Loops and Iteration.
+- [x] Session 06 – Data Structures and Integrated QA Project.
+- [ ] Session 07 – Functions and Modular Programming.
+- [ ] Object-Oriented Programming.
+- [ ] File Handling and Exception Handling.
+- [ ] Python-based QA Automation Projects.
+
+### Other Learning Areas
+
+- [ ] Automation Testing.
 - [ ] API Testing.
 - [ ] Advanced Performance Engineering.
 - [ ] Database and ETL Testing.
