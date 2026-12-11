@@ -23,11 +23,14 @@ The objective is to develop practical Python programming skills that can be used
 | Session 03 | Strings, String Operations & User Input  | Completed |
 | Session 04 | Conditional Statements & Decision Making | Completed |
 | Session 05 | Loops and Iteration                      | Completed |
-| Session 06 | Python Data Structures                   | Upcoming  |
+| Session 06 | Python Data Structures                   | Completed |
+| Session 07 | Functions and Modular Programming        | Upcoming  |
 
 ## Practical Exercises
 
 The following practical programs have been developed as part of the learning process:
+
+### Sessions 01–05
 
 - **Employee Details:** Working with variables and data types.
 - **QA Calculator:** Calculating test execution statistics and percentages.
@@ -35,6 +38,14 @@ The following practical programs have been developed as part of the learning pro
 - **QA Test Result Processor:** Processing and formatting test execution information.
 - **QA Test Execution Engine:** Implementing multiple validation conditions.
 - **QA Test Execution Simulator:** Simulating test case execution and generating execution summaries.
+
+### Session 06 – Python Data Structures
+
+- **List Operations:** Creating, accessing, modifying and managing Python lists.
+- **Set Operations:** Performing set operations and comparing test case collections.
+- **Dictionary Operations:** Managing structured test case information using key-value pairs.
+- **Collection Iteration:** Iterating through lists, tuples, sets and dictionaries.
+- **QA Test Data Management:** An integrated project combining Python data structures, loops, conditional statements and execution reporting.
 
 Each session contains its own README documentation and associated Python exercises.
 
@@ -57,8 +68,8 @@ This section follows a practical, session-based learning approach. Each session 
 
 ## Progress
 
-**Completed:** Sessions 01–05
+**Completed:** Sessions 01–06
 
-**Next Milestone:** Python Data Structures
+**Current Milestone:** Python Functions and Modular Programming (Session 07)
 
 This section will continue to evolve as I progress towards building practical Python-based QA automation and engineering solutions.
